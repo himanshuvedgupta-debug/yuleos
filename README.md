@@ -4,7 +4,7 @@
 
 <p align="center"><i>Open-source TV home screen kit</i></p>
 
-<p align="center"><b>No AI. Just snow on your TV, and the code to build yours.</b><br>
+<p align="center"><b>No AI inside. Just snow on your TV, and the code to build yours.</b><br>
 Open-source 3D Christmas village for Samsung TVs · MIT<br>
 Created by <a href="https://nervurepartners.com">Nervure Partners</a> · <a href="https://www.producthunt.com/products/yuleos-open-source-tv-home-screen-kit">On Product Hunt</a></p>
 
@@ -242,7 +242,8 @@ The app is a general pattern: **a pre-rendered 3D scene where each building is a
 - **Textures** from **[Poly Haven](https://polyhaven.com)**, **CC0**.
 - **Carols**: public-domain recordings from Wikimedia Commons (US Army and US Air Force band works). Sources are listed in `design/carols_pd/SOURCES.txt`. The melodies are traditional and in the public domain.
 - **Weather and air-quality data**: **[Open-Meteo.com](https://open-meteo.com)**, **CC BY 4.0**.
-- **Voice**: Kokoro text-to-speech (Apache 2.0).
+- **Voice**: Kokoro text-to-speech (Apache 2.0), an AI voice model; the lines are generated offline and shipped as audio files.
+- **Development**: the TV app and the Blender/build scripts were written with the help of Claude Code (Anthropic). The app itself runs no AI: no models, no chatbot, no calls to AI services.
 - **Character animation**: Adobe Mixamo motions, retargeted and baked. Mixamo's terms allow use in your own projects but not redistribution of the raw animation files, so download your own from [mixamo.com](https://www.mixamo.com) if you reuse them.
 
 **Trademarks.** Third-party app names and logos shown on the shop fronts (Netflix, Prime Video, YouTube, Disney+, Apple TV, Spotify, Hulu, BBC iPlayer and others) are trademarks of their respective owners. They appear only to label the launcher for each app and imply no endorsement or partnership. Film titles suggested by the cinema belong to their studios. Samsung, Smart TV and Tizen are trademarks of Samsung Electronics and the Linux Foundation respectively.

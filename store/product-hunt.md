@@ -17,7 +17,7 @@ A playful brand for the open-source project (it is an app, not a real operating 
 The festive operating system your TV deserves
 ```
 
-Alternatives: `No AI. Just snow on your TV, and the code to build yours` (56) · `An open-source, festive OS for your Smart TV home screen` (56)
+Alternatives: `No AI inside. Just snow on your TV, and the code to build yours` (63, too long for the tagline; use in descriptions) · `An open-source, festive OS for your Smart TV home screen` (56)
 
 ## Links
 
@@ -26,10 +26,10 @@ Alternatives: `No AI. Just snow on your TV, and the code to build yours` (56) ·
 - Additional: https://himanshuvedgupta-debug.github.io/christmas-village-privacy/ (privacy policy)
 - Add the Samsung TV store link when it goes live.
 
-## Description (241 / 260)
+## Description (237 / 260)
 
 ```
-No AI. No agents. Just snow falling on your TV, and the code to build your own. YuleOS turns a Samsung TV into a living 3D Christmas village: carols, a countdown, live weather, a daily advent ticket. Open source (MIT): fork it for any theme.
+No AI inside, just snow falling on your TV, and the code to build your own. YuleOS turns a Samsung TV into a living 3D Christmas village: carols, a countdown, live weather, a daily advent ticket. Open source (MIT): fork it for any theme.
 ```
 
 ## Topics (up to 3)
@@ -58,7 +58,7 @@ Free. Mark it as open source if the form asks.
 ```
 Hi Product Hunt 👋
 
-Today's board is full of AI agents, so here's something different: no AI, no agents, just snow falling on your TV, and the code to build your own. 🎄
+Today's board is full of AI agents, so here's something different: no AI inside, just snow falling on your TV, and the code to build your own. 🎄 (Full honesty: I built it with Claude Code as my coding partner, and the voices use Kokoro TTS. The app itself runs no AI.)
 
 Every December I wanted my TV to feel like a little Christmas village instead of a grid of app tiles. So I built YuleOS: a 3D North Pole village for Samsung TVs where snow falls, carols play, a split-flap board counts down to Christmas, and every shop on the street opens one of your TV apps.
 
